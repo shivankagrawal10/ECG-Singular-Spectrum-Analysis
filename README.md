@@ -71,8 +71,8 @@ The full run takes about 20 minutes on the hardware above, mostly due to the lar
 
 ## Data
 
-700 s of single-lead ECG sampled at 200 Hz (140,000 samples), from
-Hau-Tieng Wu's graduate Fall 2026 Complex Variables course at Courant. Data location: `data/CARD.mat`.
+700 seconds of single-lead ECG sampled at 200 Hz (140,000 samples), from
+Dr. Hau-Tieng Wu's graduate Fall 2026 Complex Variables course at Courant. Data location: `data/CARD.mat`.
 
 
 ## Author
